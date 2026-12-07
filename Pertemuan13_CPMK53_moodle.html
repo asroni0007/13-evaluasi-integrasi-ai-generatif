@@ -1,0 +1,95 @@
+<!-- Container Utama Modul Moodle -->
+<div class="moodle-modul-container"
+  style="font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; max-width: 850px; margin: 20px auto; padding: 25px; background: #ffffff; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); color: #333333; line-height: 1.6;">
+  <!-- Header Pertemuan -->
+  <div class="modul-header"
+    style="border-bottom: 3px solid #3498db; padding-bottom: 20px; margin-bottom: 25px;">
+    <span
+      style="background: #e74c3c; color: #fff; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">CPMK53</span>
+    <h1
+      style="color: #2c3e50; font-size: 26px; margin: 10px 0 5px 0; font-weight: bold;">
+      Pertemuan 13 — Evaluasi Efektivitas Integrasi AI Generatif</h1>
+    <p style="margin: 5px 0 0 0; color: #7f8c8d; font-size: 14px;">🤖 Praktikum
+      Integrasi AI • 🧪 Pengujian Keluaran AI • 📋 Nomor 13 • 🗂️ Kolom terakhir di
+      daftar CPMK: 4</p>
+  </div>
+  <!-- Tombol Link Sumber GitHub -->
+  <div style="margin-bottom: 25px; text-align: right;"><a
+      style="background: #24292e; color: #ffffff; padding: 10px 18px; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: bold; display: inline-block; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"
+      href="https://github.com/asroni0007/13-evaluasi-integrasi-ai-generatif"
+      target="_blank" rel="noopener"> 🌐 Buka Materi Lengkap di GitHub ↗ </a>
+  </div>
+  <!-- Capaian Pembelajaran -->
+  <div
+    style="background: #f8f9fa; border-left: 4px solid #3498db; padding: 15px 20px; border-radius: 0 8px 8px 0; margin-bottom: 25px;">
+    <h3
+      style="color: #2980b9; margin-top: 0; font-size: 18px; margin-bottom: 10px;">
+      🎯 Capaian Pembelajaran</h3>
+    <p style="margin: 0; font-size: 15px; color: #34495e;">Mahasiswa mampu
+      mengevaluasi efektivitas integrasi AI generatif pada aplikasi web.</p>
+  </div>
+  <!-- Cakupan -->
+  <div
+    style="border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; padding: 15px 20px; margin-bottom: 25px;">
+    <h4 style="margin: 0 0 8px 0; color: #334155; font-size: 16px;">🗺️ Cakupan</h4>
+    <p style="margin: 0; font-size: 15px; color: #475569;">Pengujian keluaran AI,
+      relevansi respons, error handling, latency, penggunaan token/API, konsistensi
+      prompt, dan analisis kualitas hasil.</p>
+  </div>
+  <!-- Materi Pokok -->
+  <div style="margin-bottom: 25px;">
+    <h3
+      style="color: #2c3e50; font-size: 18px; border-bottom: 1px solid #ecf0f1; padding-bottom: 8px;">
+      📚 Materi Pokok</h3>
+    <ul style="list-style-type: none; padding: 0; margin: 0; font-size: 15px;">
+      <li style="padding: 6px 0; border-bottom: 1px dashed #f1f2f6;">🔹 Menguji
+        keluaran AI dengan provider mock yang deterministik, lalu memeriksa struktur
+        dan isi hasil.</li>
+      <li style="padding: 6px 0; border-bottom: 1px dashed #f1f2f6;">🔹 Menilai
+        relevansi respons terhadap nama produk, kanal, dan gaya yang diminta.</li>
+      <li style="padding: 6px 0; border-bottom: 1px dashed #f1f2f6;">🔹 Error
+        handling: API key kosong, provider tidak dikenal, dan kegagalan layanan
+        eksternal tidak membocorkan detail.</li>
+      <li style="padding: 6px 0; border-bottom: 1px dashed #f1f2f6;">🔹 Latency,
+        penggunaan token/API, dan konsistensi prompt antara beberapa pemanggilan.</li>
+      <li style="padding: 6px 0;">🔹 Analisis kualitas hasil: menjelaskan temuan,
+        penyebab, dan usulan perbaikan.</li>
+    </ul>
+  </div>
+  <!-- Aktivitas Grid -->
+  <div style="margin-bottom: 25px;">
+    <h3 style="color: #2c3e50; font-size: 18px; margin-bottom: 15px;">👥
+      Aktivitas Praktikum</h3>
+    <div
+      style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px;">
+      <div
+        style="border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px; background: #fff;">
+        <h4 style="margin: 0 0 8px 0; color: #2c3e50; font-size: 15px;">📝 Uji
+          Relevansi dan Struktur</h4>
+        <p style="margin: 0; font-size: 13px; color: #64748b;">Jalankan tes
+          relevansi dan struktur. Nama produk, kanal, dan gaya harus muncul di
+          hasil, serta empat bagian wajib harus lengkap.</p>
+      </div>
+      <div
+        style="border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px; background: #fff;">
+        <h4 style="margin: 0 0 8px 0; color: #2c3e50; font-size: 15px;">⏱️ Latency
+          dan Error</h4>
+        <p style="margin: 0; font-size: 13px; color: #64748b;">Median 5 pemanggilan
+          mock harus di bawah 200 ms. Uji skenario kunci API kosong secara manual
+          dan pastikan pesan error tidak menampilkan nilai kunci.</p>
+      </div>
+      <div
+        style="border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px; background: #fff;">
+        <h4 style="margin: 0 0 8px 0; color: #2c3e50; font-size: 15px;">📊 Analisis</h4>
+        <p style="margin: 0; font-size: 13px; color: #64748b;">Tulis temuan, penyebab,
+          dan usulan perbaikan. Nilai tiap butir 0, 2, atau 4 (total maksimum 12).</p>
+      </div>
+    </div>
+  </div>
+  <!-- Catatan Penting -->
+  <div
+    style="background: #fff3cd; border: 1px solid #ffeeba; color: #856404; padding: 15px; border-radius: 8px; margin-bottom: 25px; font-size: 14px;">
+    <strong>📌 Catatan Penting:</strong> Angka "4" diambil dari kolom terakhir daftar
+    CPMK dan maknanya perlu dicek di myklass. Tes otomatis memakai provider mock
+    dan tidak memerlukan kunci API. Tautan repositori materi ada di tombol GitHub pada bagian atas modul.</div>
+</div>
